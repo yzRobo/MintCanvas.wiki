@@ -40,7 +40,3 @@ This template lets you quickly set up and personalize your own NFT gallery and m
 - [Technology Stack](Technology-Stack)
 - [Contributing](Contributing)
 - [License Information](License-Information)
-
----
-
-This project is licensed under the **GNU Affero General Public License v3.0** (AGPLv3).
