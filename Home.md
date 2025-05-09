@@ -10,9 +10,9 @@ This template lets you quickly set up and personalize your own NFT gallery and m
 
 ## Quick Start
 
-1. [Deploy with GitHub Codespaces](Getting-Started#github-codespaces-recommended) (recommended for quickest setup)
-2. Set up [essential secrets](Environment-Variables)
-3. Run the [Configuration Wizard](Configuration-Wizard)
+1. [Deploy with GitHub Codespaces](1.-Getting-Started#github-codespaces-recommended) (recommended for quickest setup)
+2. Set up [essential secrets](3.-Environment-Variables)
+3. Run the [Configuration Wizard](2.-Configuration-Wizard)
 4. Launch your dApp!
 
 ## Who Is This For?
