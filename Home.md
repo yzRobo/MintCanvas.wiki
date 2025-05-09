@@ -1,7 +1,5 @@
 # MintCanvas
 
-Welcome to the documentation wiki for MintCanvas!
-
 This template lets you quickly set up and personalize your own NFT gallery and minting platform. Built with modern web technologies (React, Vite, Tailwind CSS), it connects to Ethereum-compatible blockchains using Ethers.js.
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FyzRobo%2FMintCanvas&project-name=mint-canvas&framework=vite&env=PINATA_JWT,KV_URL,KV_REST_API_URL,KV_REST_API_TOKEN,KV_REST_API_READ_ONLY_TOKEN,REDIS_URL&envDescription=Required%20for%20IPFS%20and%20large%20file%20uploads.) 
