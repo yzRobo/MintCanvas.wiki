@@ -32,7 +32,7 @@ This template lets you quickly set up and personalize your own NFT gallery and m
 
 ## Documentation
 
-- [Getting Started Guide](Getting-Started)
+- [1. Getting Started Guide](Getting-Started)
 - [Configuration Wizard](Configuration-Wizard)
 - [Environment Variables](Environment-Variables)
 - [Network Configuration](Network-Configuration)
