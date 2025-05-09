@@ -32,11 +32,11 @@ This template lets you quickly set up and personalize your own NFT gallery and m
 
 ## Documentation
 
-- [Getting Started Guide](Getting-Started)
-- [Configuration Wizard](Configuration-Wizard)
-- [Environment Variables](Environment-Variables)
-- [Network Configuration](Network-Configuration)
-- [Deployment Guide](Deployment-Guide)
-- [Technology Stack](Technology-Stack)
+- [1. Getting Started](1.-Getting-Started)
+- [2. Configuration Wizard](2.-Configuration-Wizard)
+- [3. Environment Variables](3.-Environment-Variables)
+- [4. Network Configuration](4.-Network-Configuration)
+- [5. Deployment Guide](5.-Deployment-Guide)
+- [6. Technology Stack](6.-Technology-Stack)
 - [Contributing](Contributing)
 - [License Information](License-Information)
