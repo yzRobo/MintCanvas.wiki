@@ -1,4 +1,6 @@
-# MintCanvas
+## Welcome to MintCanvas
+
+MintCanvas is a comprehensive NFT platform template that enables you to create, showcase, and manage your digital collectibles. Like a blank canvas waiting for your creative vision, MintCanvas provides the perfect foundation for your digital art journey - with tools to both create and display your NFTs in a single elegant platform.
 
 This template lets you quickly set up and personalize your own NFT gallery and minting platform. Built with modern web technologies (React, Vite, Tailwind CSS), it connects to Ethereum-compatible blockchains using Ethers.js.
 
